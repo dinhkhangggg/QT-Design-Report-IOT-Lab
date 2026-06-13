@@ -1,0 +1,14 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>B_Tagline - HCM-UTE - 1.png</file>
+    <file>sun.png</file>
+    <file>thermometer.png</file>
+    <file>humidity.png</file>
+    <file>fan_off.png</file>
+    <file>fan_on.png</file>
+    <file>bulb_off.png</file>
+    <file>bulb_on.png</file>
+    <file>tv_off.png</file>
+    <file>tv_on.png</file>
+  </qresource>
+</RCC>
