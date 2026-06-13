@@ -42,4 +42,4 @@ python main.py
 ## Student Information
 * **Full Name:** Chong Dinh Khang
 * **Student ID:** 23161277
-* **University:** Ho Chi Minh City University of Technology and Education (HCMUTE)
+* **University:** Ho Chi Minh City University of Technology and Engineering (HCMUTE)
